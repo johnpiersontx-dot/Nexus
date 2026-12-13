@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>Nexus Learning</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Nexus Learning home">
+      <span class="brand-mark">N</span><span>NEXUS <b>LEARNING</b></span>
+    </a>
+    <nav><a href="#home">Home</a><a href="#subjects">Subjects</a><a href="#activities">Activities</a></nav>
+    <span class="status"><i></i> LEARNING HUB</span>
+  </header>
+
+  <main id="app">
+    <section id="home-view" class="view">
+      <section class="hero">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR DIGITAL LEARNING SPACE</div>
+        <h1>Explore more.<br><span>Learn differently.</span></h1>
+        <p class="hero-copy">Build skills, test your knowledge, and explore interactive activities at your own pace.</p>
+        <form id="site-search" class="searchbar">
+          <span class="search-icon">⌕</span>
+          <input id="search-input" type="search" autocomplete="off" placeholder="Search subjects, lessons, or activities..." aria-label="Search lessons">
+          <button type="submit">Search <span>→</span></button>
+        </form>
+        <div id="search-results" class="search-results" aria-live="polite"></div>
+        <div id="arcade-reveal" class="arcade-reveal" hidden>
+          <span class="reveal-icon">✦</span>
+          <div><b>Special destination unlocked</b><small>Your interactive game collection is ready.</small></div>
+          <a class="button button-primary" href="#arcade">Enter Arcade <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span>✦ Self-paced learning</span><span>◈ Interactive practice</span><span>⌁ Progress saved on this device</span></div>
+      </section>
+
+      <section id="subjects" class="section">
+        <div class="section-heading"><div><div class="eyebrow">EXPLORE YOUR INTERESTS</div><h2>Learning pathways</h2></div><span class="section-note">Choose a subject to get started</span></div>
+        <div class="subject-grid">
+          <article class="subject-card"><div class="subject-icon violet">∑</div><h3>Mathematics</h3><p>Patterns, numbers, logic, and problem-solving.</p><button class="text-button" data-subject="Mathematics">Explore subject →</button></article>
+          <article class="subject-card"><div class="subject-icon blue">⚛</div><h3>Science</h3><p>Discover physics, biology, space, and the natural world.</p><button class="text-button" data-subject="Science">Explore subject →</button></article>
+          <article class="subject-card"><div class="subject-icon cyan">◎</div><h3>Geography</h3><p>Explore maps, places, environments, and cultures.</p><button class="text-button" data-subject="Geography">Explore subject →</button></article>
+          <article class="subject-card"><div class="subject-icon pink">⌘</div><h3>Technology</h3><p>Learn about coding, computers, and digital creativity.</p><button class="text-button" data-subject="Technology">Explore subject →</button></article>
+        </div>
+      </section>
+
+      <section id="activities" class="section activity-section">
+        <div class="section-heading"><div><div class="eyebrow">PRACTICE BY DOING</div><h2>Featured activities</h2></div><span class="section-note">Short challenges to sharpen your skills</span></div>
+        <div class="activity-grid">
+          <article class="activity-card"><div class="activity-top"><span class="pill">MATH</span><span>05 MIN</span></div><h3>Number patterns</h3><p>Find the rule behind a sequence and predict what comes next.</p><button class="button button-quiet" data-quiz="patterns">Start activity <span>→</span></button></article>
+          <article class="activity-card"><div class="activity-top"><span class="pill pill-blue">SCIENCE</span><span>03 MIN</span></div><h3>Space knowledge</h3><p>Check what you know about planets and our solar system.</p><button class="button button-quiet" data-quiz="space">Start activity <span>→</span></button></article>
+          <article class="activity-card"><div class="activity-top"><span class="pill pill-cyan">GEOGRAPHY</span><span>04 MIN</span></div><h3>World facts</h3><p>Explore basic facts about Earth's continents and oceans.</p><button class="button button-quiet" data-quiz="world">Start activity <span>→</span></button></article>
+        </div>
+      </section>
+      <footer><span>© 2026 NEXUS LEARNING</span><span>Curiosity powers progress.</span></footer>
+    </section>
+
+    <section id="arcade-view" class="view" hidden>
+      <div class="subnav"><a href="#home">← Learning hub</a><span class="arcade-label">✦ NEXUS ARCADE</span></div>
+      <section class="arcade-hero"><div class="eyebrow"><span class="eyebrow-dot"></span> ARCADE COLLECTION</div><h1>Play. Explore.<br><span>Level up.</span></h1><p>Pick a game, chase a high score, and have fun. Your best scores are saved in this browser.</p>
+        <div class="arcade-tools"><input id="game-search" type="search" placeholder="Find a game..." aria-label="Find a game"><select id="game-filter" aria-label="Filter games"><option value="all">All categories</option><option value="action">Action</option><option value="racing">Racing</option><option value="survival">Survival</option><option value="adventure">Adventure</option><option value="arcade">Arcade</option><option value="favorites">Favorites</option></select></div>
+      </section>
+      <div class="section-heading"><div><div class="eyebrow">GAME LIBRARY</div><h2>Choose your next challenge</h2></div><span class="section-note">Six original mini-games</span></div>
+      <div id="game-grid" class="game-grid"></div>
+
+      <section class="portal-section" aria-labelledby="portal-heading">
+        <div class="section-heading"><div><div class="eyebrow">MORE PLACES TO PLAY</div><h2 id="portal-heading">Game portals</h2></div><span class="section-note">Explore games from other websites</span></div>
+        <div class="portal-grid">
+          <article class="portal-card portal-poki"><div class="portal-mark">P</div><div class="portal-copy"><h3>Poki</h3><p>Discover a huge collection of quick browser games.</p><a class="portal-link" href="https://poki.com/">Visit Poki <span>↗</span></a></div></article>
+          <article class="portal-card portal-crazy"><div class="portal-mark">C</div><div class="portal-copy"><h3>CrazyGames</h3><p>Explore action, racing, puzzle, and multiplayer games.</p><a class="portal-link" href="https://www.crazygames.com/">Visit CrazyGames <span>↗</span></a></div></article>
+          <article class="portal-card portal-coolmath"><div class="portal-mark">∑</div><div class="portal-copy"><h3>Coolmath Games</h3><p>Play puzzles, strategy games, and brain teasers.</p><a class="portal-link" href="https://www.coolmathgames.com/">Visit Coolmath <span>↗</span></a></div></article>
+          <article class="portal-card portal-y8"><div class="portal-mark">Y8</div><div class="portal-copy"><h3>Y8</h3><p>Browse a wide variety of online games.</p><a class="portal-link" href="https://www.y8.com/">Visit Y8 <span>↗</span></a></div></article>
+        </div>
+        <p class="portal-note">These links open in this same tab. Some sites restrict embedded gameplay, so Nexus takes you to the game’s own website.</p>
+      </section>
+
+      <section class="proxy-section" id="proxy-portal" aria-labelledby="proxy-heading">
+        <div class="section-heading"><div><div class="eyebrow">BROWSE SMARTER</div><h2 id="proxy-heading">Proxy & privacy portal</h2></div><span class="section-note">Learn how web connections are protected</span></div>
+        <div class="proxy-info-grid">
+          <article class="proxy-info-card"><div class="proxy-symbol">↔</div><h3>What is a proxy?</h3><p>A proxy server sits between a device and a website. Learn what it does, what it can see, and its limitations.</p><a class="portal-link" href="https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/">Read the proxy guide →</a></article>
+          <article class="proxy-info-card"><div class="proxy-symbol">⌑</div><h3>Safer browsing</h3><p>Learn practical ways to protect personal information and recognize risky websites.</p><a class="portal-link" href="https://www.mozilla.org/en-US/privacy/tips/">Mozilla privacy tips →</a></article>
+          <article class="proxy-info-card"><div class="proxy-symbol">盾</div><h3>Stay in control</h3><p>Use only browsing tools approved for your device and network. A proxy does not guarantee anonymity or security.</p><a class="portal-link" href="https://www.consumer.ftc.gov/articles/how-protect-your-privacy-online">Online privacy basics →</a></article>
+        </div>
+        <p class="portal-note">This portal is an educational directory, not a proxy service. It does not provide tools for bypassing school or network restrictions. Links open in the same tab.</p>
+      </section>
+
+      <section class="browser-games-section" aria-labelledby="browser-games-heading">
+        <div class="section-heading"><div><div class="eyebrow">PLAY RIGHT IN YOUR BROWSER</div><h2 id="browser-games-heading">Chromebook-friendly games</h2></div><span class="section-note">No app installation needed</span></div>
+        <div class="browser-game-grid">
+          <article class="browser-game-card"><div class="browser-game-icon road-icon">🚗</div><div class="browser-game-copy"><span class="browser-game-tag">DRIVING · 3D</span><h3>Slow Roads</h3><p>Take a relaxing drive through endless generated scenery. Try lower graphics settings if it lags.</p><a href="https://slowroads.io/" class="portal-link">Play Slow Roads <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon track-icon">🏎️</div><div class="browser-game-copy"><span class="browser-game-tag">RACING · 3D</span><h3>PolyTrack</h3><p>Race around low-poly tracks and try building your own courses.</p><a href="https://polytrack.kodub.com/" class="portal-link">Play PolyTrack <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon drive-icon">🚙</div><div class="browser-game-copy"><span class="browser-game-tag">DRIVING · PUZZLE</span><h3>Drive Mad</h3><p>Guide unusual vehicles across tricky bridges and ramps.</p><a href="https://poki.com/en/g/drive-mad" class="portal-link">Play Drive Mad <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon moto-icon">🏍️</div><div class="browser-game-copy"><span class="browser-game-tag">RACING · 2D</span><h3>Moto X3M</h3><p>Ride through short obstacle courses and time your jumps.</p><a href="https://poki.com/en/g/moto-x3m" class="portal-link">Play Moto X3M <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon hex-icon">💫</div><div class="browser-game-copy"><span class="browser-game-tag">RACING · 3D</span><h3>HexGL</h3><p>A futuristic speed-racing game with graphics quality options.</p><a href="https://hexgl.bkcore.com/" class="portal-link">Play HexGL <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon chess-icon">♟️</div><div class="browser-game-copy"><span class="browser-game-tag">STRATEGY · LIGHT</span><h3>Lichess</h3><p>Play chess, solve puzzles, or practice against the computer.</p><a href="https://lichess.org/" class="portal-link">Play Lichess <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon draw-icon">✏️</div><div class="browser-game-copy"><span class="browser-game-tag">DRAWING · LIGHT</span><h3>Quick, Draw!</h3><p>Draw a prompt and see if the computer can recognize your sketch.</p><a href="https://quickdraw.withgoogle.com/" class="portal-link">Play Quick, Draw! <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon alchemy-icon">🧪</div><div class="browser-game-copy"><span class="browser-game-tag">PUZZLE · LIGHT</span><h3>Little Alchemy 2</h3><p>Combine items to discover new things and experiment with ideas.</p><a href="https://littlealchemy2.com/" class="portal-link">Play Little Alchemy 2 <span>→</span></a></div></article>
+          <article class="browser-game-card"><div class="browser-game-icon line-icon">🛷</div><div class="browser-game-copy"><span class="browser-game-tag">CREATIVE · LIGHT</span><h3>Line Rider</h3><p>Draw a track and watch a tiny sledder follow the path.</p><a href="https://www.linerider.com/" class="portal-link">Play Line Rider <span>→</span></a></div></article>
+        </div>
+        <p class="portal-note">Most of these run in Chrome without installing an app. 3D games can be demanding on older Chromebooks, and school-managed devices may block game websites.</p>
+      </section>
+      <footer><span>© 2026 NEXUS ARCADE</span><a href="#home">Back to learning hub ↑</a></footer>
+    </section>
+
+    <section id="game-view" class="view" hidden>
+      <div class="subnav"><a href="#arcade">← All games</a><span class="arcade-label">NEXUS ARCADE</span></div>
+      <div class="game-header"><div><div class="eyebrow">NOW PLAYING</div><h1 id="game-title">Game</h1><p id="game-description"></p></div><div class="score-panel"><small>YOUR BEST</small><strong id="best-score">0</strong></div></div>
+      <div class="game-shell">
+        <canvas id="game-canvas" width="800" height="450" aria-label="Game play area"></canvas>
+        <div id="game-overlay" class="game-overlay"><div class="overlay-card"><div class="overlay-symbol">▶</div><h2 id="overlay-title">Ready?</h2><p id="overlay-copy">Press start when you're ready.</p><button id="start-game" class="button button-primary">Start game →</button></div></div>
+      </div>
+      <div class="game-controls"><span id="control-hint">Controls: keyboard</span><span>Score: <b id="current-score">0</b></span><button id="restart-game" class="text-button">Restart ↻</button></div>
+      <div class="mobile-controls" id="mobile-controls"><button data-key="ArrowLeft">←</button><button data-key="ArrowUp">↑</button><button data-key="ArrowDown">↓</button><button data-key="ArrowRight">→</button><button data-key=" ">●</button></div>
+    </section>
+  </main>
+
+  <dialog id="quiz-dialog">
+    <form method="dialog" class="dialog-close"><button aria-label="Close">×</button></form>
+    <div class="eyebrow">QUICK KNOWLEDGE CHECK</div><h2 id="quiz-title">Activity</h2><p id="quiz-question"></p><div id="quiz-options" class="quiz-options"></div><p id="quiz-feedback" aria-live="polite"></p><button id="quiz-next" class="button button-primary" hidden>Continue</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
